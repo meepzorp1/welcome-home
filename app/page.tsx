@@ -55,7 +55,7 @@ export default function Home() {
           <div
             role="img"
             aria-label="Sunlit cabin dining room"
-            className="order-1 min-[701px]:order-2 h-[250px] border-0 min-[701px]:border-[16px] border-home-forest bg-cover bg-center min-[701px]:h-full min-[701px]:min-h-[400px]"
+            className="order-1 min-[701px]:order-2 h-62.5 border-0 min-[701px]:border-16px border-home-forest bg-cover bg-center min-[701px]:h-full min-[701px]:min-h-100"
             style={{ backgroundImage: "url('/cabin-window.png')" }}
           />
         </section>
